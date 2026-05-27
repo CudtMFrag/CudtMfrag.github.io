@@ -13,6 +13,6 @@
   },
   "devDependencies": {
     "@astrojs/rss": "^4.0.11",
-    "@astrojs/sitemap": "^3.3.0"
+    "@astrojs/sitemap": "^3.7.3"
   }
 }
